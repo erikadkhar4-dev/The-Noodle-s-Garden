@@ -139,3 +139,4 @@ footer .logo{display:block;margin-bottom:8px;color:var(--text)}
   .lb .pv,.lb .nx{top:auto;bottom:24px}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+.reveal{opacity:1 !important;transform:none !important}
