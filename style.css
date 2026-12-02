@@ -4,16 +4,6 @@
   --gold:#f2b84b; --chili:#e2412b; --noodle:#f6c21c; --leaf:#5aa469;
   --radius:18px;
 }
-
-  
-
-  
-  
-
-
-  
-  
-
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{font-family:'Manrope',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;overflow-x:hidden}
